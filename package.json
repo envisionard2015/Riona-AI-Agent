@@ -27,7 +27,7 @@
   "license": "ISC",
   "description": "Riona-AI-Agent is an AI-powered automation tool designed to interact with various social media platforms.",
   "dependencies": {
-    "@google/genai": "^1.45.0",
+    "@google/genai": "^2.7.0",
     "@tensorflow/tfjs": "^4.22.0",
     "@tensorflow/tfjs-node": "^4.22.0",
     "axios": "^1.13.6",
